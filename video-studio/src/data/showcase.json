@@ -1,0 +1,121 @@
+{
+  "brand": {
+    "title": "哈基家族 · Antigravity 开源六件套",
+    "subtitle": "专治 AI 失忆、上下文聊爆、换机重配麻烦与追更漏看",
+    "repoOwner": "github.com/cishengfu",
+    "installLine": "git clone https://github.com/cishengfu/agy-memory && install.bat",
+    "badges": ["解决真实开发痛点", "不用额外装环境", "开源免费零依赖"]
+  },
+  "tokens": {
+    "bg1": "#12151c",
+    "bg2": "#1a1f29",
+    "bg3": "#232a37",
+    "fg1": "#eef2f8",
+    "fg2": "#b2bccd",
+    "fg3": "#7f8ca1",
+    "bd1": "#2d3646",
+    "bd2": "#232b39",
+    "accent": "#60a5fa",
+    "accentSoft": "rgba(96, 165, 250, 0.16)",
+    "ok": "#4ade80",
+    "okBg": "rgba(74, 222, 128, 0.14)",
+    "warn": "#fbbf24",
+    "warnBg": "rgba(251, 191, 36, 0.14)",
+    "danger": "#f87171",
+    "dangerBg": "rgba(248, 113, 113, 0.15)",
+    "fontSans": "\"Microsoft YaHei\", \"PingFang SC\", \"Segoe UI\", -apple-system, BlinkMacSystemFont, sans-serif",
+    "fontMono": "Consolas, \"Cascadia Mono\", ui-monospace, SFMono-Regular, Menlo, monospace"
+  },
+  "plugins": [
+    {
+      "id": "agy-memory",
+      "cnName": "哈基秘书",
+      "enName": "AGY Memory",
+      "version": "v0.6.0",
+      "category": "防 AI 失忆",
+      "logo": "logos/agy-memory.png",
+      "accent": "#4a7ce0",
+      "tagline": "让 AI 跨项目记住你的习惯、踩过的坑和做过的决定，开新窗不用从头教",
+      "highlights": [
+        "新开窗口自动带出偏好、项目进度和历史踩坑，告别反复交代",
+        "跨项目知识自动串成星图，还能定期体检清理重复和过时记忆",
+        "自带可视化面板与录屏防泄密，敏感路径和私密内容一键打码"
+      ]
+    },
+    {
+      "id": "agy-scratchpad",
+      "cnName": "哈基随笔",
+      "enName": "AGY Scratchpad",
+      "version": "v0.2.1",
+      "category": "灵感备忘",
+      "logo": "logos/agy-scratchpad.png",
+      "accent": "#d98a2b",
+      "tagline": "干活半路冒出的点子和延后待办随手记下，不打断主线也不怕忘",
+      "highlights": [
+        "平时完全不占对话额度，只有你想记或想找的时候才呼出来",
+        "自带专属「影子小抄」，给自己看的私密便签默认对 AI 隐身",
+        "重要灵感可顺手同步给哈基秘书，做完一键标完成不堆烂尾"
+      ]
+    },
+    {
+      "id": "agy-pulse",
+      "cnName": "哈基信使",
+      "enName": "AGY Pulse",
+      "version": "v0.3.1",
+      "category": "免费盯盘",
+      "logo": "logos/agy-pulse.png",
+      "accent": "#0ea5a4",
+      "tagline": "零 Token 自动帮你盯 GitHub 发版、RSS 订阅和本地仓库，有动静轻声报信",
+      "highlights": [
+        "后台自己巡检不烧一分额度，盯开源更新、博客和复查提醒很省心",
+        "有新消息只在回复末尾轻声提一句，绝不刷屏打断正常干活",
+        "侧边栏永久保留情报时间线，有用的内容可一键转存随笔或记忆"
+      ]
+    },
+    {
+      "id": "agy-ctx-guard",
+      "cnName": "哈基的上下文哨兵",
+      "enName": "AGY Context Guard",
+      "version": "v0.2.0",
+      "category": "防对话聊爆",
+      "logo": "logos/agy-ctx-guard.png",
+      "accent": "#16a34a",
+      "tagline": "盯紧对话长度防 AI 聊久变笨，快满时帮写交接单换新窗，顺手查耗额大户",
+      "highlights": [
+        "绿黄橙红四档进度灯，一眼看清当前窗口还剩多少安全空间",
+        "对话快满时先给你生成交接单，开新窗口直接接着干不断片",
+        "一键体检本机插件与规则开销，揪出太长或容易 4 倍扣额的配置坑"
+      ]
+    },
+    {
+      "id": "agy-pocket",
+      "cnName": "随身哈基米",
+      "enName": "AGY Pocket",
+      "version": "v0.3.2",
+      "category": "U 盘随身带",
+      "logo": "logos/agy-pocket.png",
+      "accent": "#c07840",
+      "tagline": "把插件、记忆和个人配置加密装进 U 盘随身带，借别人电脑用完一键清痕",
+      "highlights": [
+        "插上 U 盘自动对比加密同步，口令绝不落盘，换电脑秒还原全套习惯",
+        "借别人电脑也能安全套用自己的配置，用完拔盘一键清痕还原现场",
+        "出门前支持一键只读验包，提前确认 U 盘备份完整能用不翻车"
+      ]
+    },
+    {
+      "id": "farsight",
+      "cnName": "哈基的远视主义",
+      "enName": "AGY Farsight",
+      "version": "v0.1.1",
+      "category": "防写死返工",
+      "logo": "logos/farsight.png",
+      "accent": "#6366f1",
+      "tagline": "让 AI 动工前先看长远、顺手留好扩展口，既不把代码写死也不瞎堆重架子",
+      "highlights": [
+        "先对齐最终要长成什么样，眼前只切出最稳妥的最小一步",
+        "低成本顺手留扩展位，坚决不为了假想需求提前写一堆没用的代码",
+        "给老功能加东西时顺手复核旧上限和告警，防止新改动把旧预算顶爆"
+      ]
+    }
+  ]
+}

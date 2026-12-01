@@ -1,0 +1,5 @@
+video-studio/node_modules/
+video-studio/.remotion/
+video-studio/out/
+*.tmp
+.DS_Store

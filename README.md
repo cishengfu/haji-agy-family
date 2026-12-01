@@ -1,0 +1,52 @@
+<div align="center">
+  <h1>哈基家族 · Google Antigravity 开源六件套</h1>
+  <p>专治 AI 失忆、上下文聊爆、换机重配麻烦与追更漏看 · 零第三方依赖 · 免装 Node.js 开箱直装</p>
+  <p>
+    <img src="https://img.shields.io/badge/plugins-6%20open%20source-2563eb?style=flat-square" alt="plugins" />
+    <img src="https://img.shields.io/badge/runtime-zero%20deps-16a34a?style=flat-square" alt="zero-deps" />
+    <img src="https://img.shields.io/badge/AGY%20Market-Track%201%20Submitted-0ea5a4?style=flat-square" alt="agy-market" />
+    <img src="https://img.shields.io/badge/license-MIT-4f5869?style=flat-square" alt="license" />
+  </p>
+  <a href="./showcase/haji-family-showcase.mp4">
+    <img src="./showcase/haji-family-showcase.gif" alt="哈基家族 Antigravity 开源六件套全家福宣传动图" width="840" />
+  </a>
+  <p>
+    🎬 <a href="./showcase/haji-family-showcase.mp4">下载 / 查看 1080p 高清宣传片（MP4 · 18s）</a> ·
+    🎨 <a href="./DESIGN.md">查看家族统一设计契约（DESIGN.md）</a> ·
+    🧩 <a href="./video-studio/README.md">Remotion 视频源码工程</a>
+  </p>
+</div>
+
+---
+
+## 六件套解决什么问题？（大白话导航）
+
+每款插件均可**单独安装、零侵入使用**；组合装齐后按需自动联动，同时尽量少占平时对话上下文额度：
+
+| 序号 | 插件 | 版本 | 专治什么痛点？ | 核心亮点 | 开源仓库 |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| 1 | **哈基秘书**<br>`agy-memory` | `v0.6.0` | **防 AI 失忆** | 开新窗口自动带出偏好、进度和踩坑；跨项目 `[[双链]]` 星图体检；录屏隐私遮罩 | [`cishengfu/agy-memory`](https://github.com/cishengfu/agy-memory) |
+| 2 | **哈基随笔**<br>`agy-scratchpad` | `v0.2.1` | **灵感备忘不打断** | 平时 0 Hook 零额度开销；私密「影子小抄」对 AI 隐身；可顺手同步哈基秘书 | [`cishengfu/agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) |
+| 3 | **哈基信使**<br>`agy-pulse` | `v0.3.1` | **零 Token 免费盯盘** | 后台自己巡检 GitHub 发版 / RSS / 本地仓库；有动静只在回复末尾轻声提一句 | [`cishengfu/agy-pulse`](https://github.com/cishengfu/agy-pulse) |
+| 4 | **哈基的上下文哨兵**<br>`agy-ctx-guard` | `v0.2.0` | **防对话聊爆变笨** | 绿黄橙红四档灯；快满时先写交接单再换新窗；一键体检 4 倍扣额配置坑 | [`cishengfu/agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) |
+| 5 | **随身哈基米**<br>`agy-pocket` | `v0.3.2` | **U 盘随身带 & 借机清痕** | AES-256-GCM 加密打包插件/记忆/配置进 U 盘；借别人电脑用完一键清痕还原 | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
+| 6 | **哈基的远视主义**<br>`farsight` | `v0.1.1` | **防写死返工 & 瞎堆架构** | 动工前先看清终局再切最小一步；低成本留扩展位；顺手复核旧上限防顶爆 | [`cishengfu/farsight`](https://github.com/cishengfu/farsight) |
+
+---
+
+## 不用自己配 Node.js · 开箱即装
+
+六大开源仓全部已完成 **免装 Node.js 自安装升级**，即使本机未独立安装 Node.js，也能直接复用 Antigravity 内置 `agy-node` 一键装好：
+
+- **Windows 用户**：克隆任意仓库后，直接双击或运行仓库根目录下的 `install.bat`；
+- **AI 助手一键代装**：直接把仓库里的 `INSTALL_AGENT.md` 丢给 Antigravity，让 AI 按步骤替你装好；
+- **AGY Market 插件市场**：已全部通过 `azwosile/agy-market-catalog` 官方校验（`check-submission.mjs` 6/6 `APPROVED`），并提交两批上架 PR（[#24](https://github.com/azwosile/agy-market-catalog/pull/24) · [#25](https://github.com/azwosile/agy-market-catalog/pull/25)）。
+
+---
+
+## 本仓库内容说明
+
+- [`showcase/`](./showcase)：成品宣传视频（1080p MP4）与轻量动图（GIF）。
+- [`DESIGN.md`](./DESIGN.md)：遵循 Google Labs `design-md` 规范提炼的家族视觉设计契约（Calm Tactile Workbench 明暗双主题、三层顶栏规范、360px/1120px 双断点、去 AI 味硬禁令）。
+- [`STITCH_MCP_GUIDE.md`](./STITCH_MCP_GUIDE.md)：Google Stitch MCP 按需接入指南（脱敏占位符示范，平时 0 常驻开销）。
+- [`video-studio/`](./video-studio)：基于 Remotion 的数据驱动视频源码工程，修改 `video-studio/src/data/showcase.json` 即可重新出片或使用 `SinglePluginDemo` 导出单插件短片。
