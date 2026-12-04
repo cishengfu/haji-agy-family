@@ -25,12 +25,12 @@
 
 | 序号 | 插件 | 版本 | 专治什么痛点？ | 核心亮点 | 开源仓库 |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| 1 | **哈基秘书**<br>`agy-memory` | `v0.6.0` | **防 AI 失忆** | 开新窗口自动带出偏好、进度和踩坑；跨项目 `[[双链]]` 星图体检；录屏隐私遮罩 | [`cishengfu/agy-memory`](https://github.com/cishengfu/agy-memory) |
-| 2 | **哈基随笔**<br>`agy-scratchpad` | `v0.2.1` | **灵感备忘不打断** | 平时 0 Hook 零额度开销；私密「影子小抄」对 AI 隐身；可顺手同步哈基秘书 | [`cishengfu/agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) |
-| 3 | **哈基信使**<br>`agy-pulse` | `v0.3.1` | **零 Token 免费盯盘** | 后台自己巡检 GitHub 发版 / RSS / 本地仓库；有动静只在回复末尾轻声提一句 | [`cishengfu/agy-pulse`](https://github.com/cishengfu/agy-pulse) |
-| 4 | **哈基的上下文哨兵**<br>`agy-ctx-guard` | `v0.2.0` | **防对话聊爆变笨** | 绿黄橙红四档灯；快满时先写交接单再换新窗；一键体检 4 倍扣额配置坑 | [`cishengfu/agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) |
-| 5 | **随身哈基米**<br>`agy-pocket` | `v0.3.2` | **U 盘随身带 & 借机清痕** | AES-256-GCM 加密打包插件/记忆/配置进 U 盘；借别人电脑用完一键清痕还原 | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
-| 6 | **哈基的远视主义**<br>`farsight` | `v0.1.1` | **防写死返工 & 瞎堆架构** | 动工前先看清终局再切最小一步；低成本留扩展位；顺手复核旧上限防顶爆 | [`cishengfu/farsight`](https://github.com/cishengfu/farsight) |
+| 1 | **哈基秘书**<br>`agy-memory` | `v0.8.0` | **防 AI 失忆** | 开新窗口自动带出偏好、进度和踩坑；跨项目 `[[双链]]` 星图体检；录屏隐私遮罩 | [`cishengfu/agy-memory`](https://github.com/cishengfu/agy-memory) |
+| 2 | **哈基随笔**<br>`agy-scratchpad` | `v0.2.2` | **灵感备忘不打断** | 平时 0 Hook 零额度开销；私密「影子小抄」对 AI 隐身；可顺手同步哈基秘书 | [`cishengfu/agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) |
+| 3 | **哈基信使**<br>`agy-pulse` | `v0.4.0` | **零 Token 免费盯盘** | 后台自己巡检 GitHub 发版 / RSS / 本地仓库；有动静只在回复末尾轻声提一句 | [`cishengfu/agy-pulse`](https://github.com/cishengfu/agy-pulse) |
+| 4 | **哈基哨兵**<br>`agy-ctx-guard` | `v1.0.0` | **防对话聊爆变笨** | 独立左侧栏四档水位哨戒、只读 SQLite 多会话收件箱、客观交付回执与插件 4 倍扣额审计 | [`cishengfu/agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) |
+| 5 | **随身哈基米**<br>`agy-pocket` | `v0.3.3` | **U 盘随身带 & 借机清痕** | AES-256-GCM 加密打包插件/记忆/配置进 U 盘；借别人电脑用完一键清痕还原 | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
+| 6 | **哈基的远视主义**<br>`farsight` | `v0.1.2` | **防写死返工 & 瞎堆架构** | 动工前先看清终局再切最小一步；低成本留扩展位；顺手复核旧上限防顶爆 | [`cishengfu/farsight`](https://github.com/cishengfu/farsight) |
 
 ---
 
