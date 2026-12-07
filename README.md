@@ -4,7 +4,7 @@
   <p>
     <img src="https://img.shields.io/badge/plugins-6%20open%20source-2563eb?style=flat-square" alt="plugins" />
     <img src="https://img.shields.io/badge/runtime-zero%20deps-16a34a?style=flat-square" alt="zero-deps" />
-    <img src="https://img.shields.io/badge/AGY%20Market-Track%201%20Submitted-0ea5a4?style=flat-square" alt="agy-market" />
+    <img src="https://img.shields.io/badge/AGY%20Market-Track%201%20Listed-0ea5a4?style=flat-square" alt="agy-market" />
     <img src="https://img.shields.io/badge/license-MIT-4f5869?style=flat-square" alt="license" />
   </p>
   <a href="./showcase/haji-family-showcase.mp4">
@@ -25,12 +25,12 @@
 
 | 序号 | 插件 | 版本 | 专治什么痛点？ | 核心亮点 | 开源仓库 |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| 1 | **哈基秘书**<br>`agy-memory` | `v0.8.0` | **防 AI 失忆** | 开新窗口自动带出偏好、进度和踩坑；跨项目 `[[双链]]` 星图体检；录屏隐私遮罩 | [`cishengfu/agy-memory`](https://github.com/cishengfu/agy-memory) |
-| 2 | **哈基随笔**<br>`agy-scratchpad` | `v0.2.2` | **灵感备忘不打断** | 平时 0 Hook 零额度开销；私密「影子小抄」对 AI 隐身；可顺手同步哈基秘书 | [`cishengfu/agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) |
-| 3 | **哈基信使**<br>`agy-pulse` | `v0.4.0` | **零 Token 免费盯盘** | 后台自己巡检 GitHub 发版 / RSS / 本地仓库；有动静只在回复末尾轻声提一句 | [`cishengfu/agy-pulse`](https://github.com/cishengfu/agy-pulse) |
+| 1 | **哈基秘书**<br>`agy-memory` | `v0.8.0` | **防 AI 失忆** | 开新窗口自动带出偏好、进度和踩坑；跨项目 `[[双链]]` 星图体检；L3 原话双册归档、凭据脱敏与按需教程 | [`cishengfu/agy-memory`](https://github.com/cishengfu/agy-memory) |
+| 2 | **哈基随笔**<br>`agy-scratchpad` | `v0.2.3` | **灵感备忘不打断** | 平时 0 Hook 零额度开销；每条独立预览/编辑态与影子「小抄」隐身；可顺手同步哈基秘书 | [`cishengfu/agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) |
+| 3 | **哈基信使**<br>`agy-pulse` | `v0.4.1` | **零 Token 免费盯盘** | 后台自己巡检 GitHub / RSS / B 站收藏夹 / 本地仓库；支持一键送学去重分流与仅限本轮轻声报信 | [`cishengfu/agy-pulse`](https://github.com/cishengfu/agy-pulse) |
 | 4 | **哈基哨兵**<br>`agy-ctx-guard` | `v1.0.0` | **防对话聊爆变笨** | 独立左侧栏四档水位哨戒、只读 SQLite 多会话收件箱、客观交付回执与插件 4 倍扣额审计 | [`cishengfu/agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) |
-| 5 | **随身哈基米**<br>`agy-pocket` | `v0.3.3` | **U 盘随身带 & 借机清痕** | AES-256-GCM 加密打包插件/记忆/配置进 U 盘；借别人电脑用完一键清痕还原 | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
-| 6 | **哈基的远视主义**<br>`farsight` | `v0.1.2` | **防写死返工 & 瞎堆架构** | 动工前先看清终局再切最小一步；低成本留扩展位；顺手复核旧上限防顶爆 | [`cishengfu/farsight`](https://github.com/cishengfu/farsight) |
+| 5 | **随身哈基米**<br>`agy-pocket` | `v0.3.4` | **U 盘随身带 & 借机清痕** | AES-256-GCM 加密打包全家族插件/记忆/配置进 U 盘；支持借机增量归巢与用完一键清痕还原 | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
+| 6 | **哈基的远视主义**<br>`farsight` | `v0.1.3` | **防写死返工 & 瞎堆架构** | 动工前先看清终局再切最小一步；低成本留扩展位；复核旧上限防顶爆；排查必溯源全链路 | [`cishengfu/farsight`](https://github.com/cishengfu/farsight) |
 
 ---
 
@@ -40,7 +40,7 @@
 
 - **Windows 用户**：克隆任意仓库后，直接双击或运行仓库根目录下的 `install.bat`；
 - **AI 助手一键代装**：直接把仓库里的 `INSTALL_AGENT.md` 丢给 Antigravity，让 AI 按步骤替你装好；
-- **AGY Market 插件市场**：已全部通过 `azwosile/agy-market-catalog` 官方校验（`check-submission.mjs` 6/6 `APPROVED`），并提交两批上架 PR（[#24](https://github.com/azwosile/agy-market-catalog/pull/24) · [#25](https://github.com/azwosile/agy-market-catalog/pull/25)）。
+- **AGY Market 插件市场**：已全部通过 `azwosile/agy-market-catalog` 官方校验（`check-submission.mjs` 6/6 `APPROVED`）并正式合入上架（[#24](https://github.com/azwosile/agy-market-catalog/pull/24) · [#25](https://github.com/azwosile/agy-market-catalog/pull/25) `MERGED`），后续随 GitHub Release 每 30 分钟自动同步新版。
 
 ---
 
