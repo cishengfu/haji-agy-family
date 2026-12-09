@@ -25,11 +25,11 @@
 
 | 序号 | 插件 | 版本 | 专治什么痛点？ | 核心亮点 | 开源仓库 |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| 1 | **哈基秘书**<br>`agy-memory` | `v0.8.0` | **防 AI 失忆** | 开新窗口自动带出偏好、进度和踩坑；跨项目 `[[双链]]` 星图体检；L3 原话双册归档、凭据脱敏与按需教程 | [`cishengfu/agy-memory`](https://github.com/cishengfu/agy-memory) |
-| 2 | **哈基随笔**<br>`agy-scratchpad` | `v0.2.3` | **灵感备忘不打断** | 平时 0 Hook 零额度开销；每条独立预览/编辑态与影子「小抄」隐身；可顺手同步哈基秘书 | [`cishengfu/agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) |
-| 3 | **哈基信使**<br>`agy-pulse` | `v0.4.1` | **零 Token 免费盯盘** | 后台自己巡检 GitHub / RSS / B 站收藏夹 / 本地仓库；支持一键送学去重分流与仅限本轮轻声报信 | [`cishengfu/agy-pulse`](https://github.com/cishengfu/agy-pulse) |
-| 4 | **哈基哨兵**<br>`agy-ctx-guard` | `v1.0.0` | **防对话聊爆变笨** | 独立左侧栏四档水位哨戒、只读 SQLite 多会话收件箱、客观交付回执与插件 4 倍扣额审计 | [`cishengfu/agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) |
-| 5 | **随身哈基米**<br>`agy-pocket` | `v0.3.4` | **U 盘随身带 & 借机清痕** | AES-256-GCM 加密打包全家族插件/记忆/配置进 U 盘；支持借机增量归巢与用完一键清痕还原 | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
+| 1 | **哈基秘书**<br>`agy-memory` | `v0.8.1` | **防 AI 失忆** | 开新窗口自动带出偏好、进度和踩坑（8 位短 ID 限流降噪）；跨项目 `[[双链]]` 星图体检；L3 原话双册归档、凭据脱敏与分级懒加载 | [`cishengfu/agy-memory`](https://github.com/cishengfu/agy-memory) |
+| 2 | **哈基随笔**<br>`agy-scratchpad` | `v0.2.4` | **灵感备忘不打断** | 平时 0 Hook + MCP 全面懒加载零常驻开销；每条独立预览/编辑态与影子「小抄」隐身；可顺手同步哈基秘书 | [`cishengfu/agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) |
+| 3 | **哈基信使**<br>`agy-pulse` | `v0.4.2` | **零 Token 免费盯盘** | 后台自己巡检 GitHub / RSS / B 站收藏夹 / 本地仓库；MCP 分级懒加载降常驻；支持一键送学去重分流与仅限本轮轻声报信 | [`cishengfu/agy-pulse`](https://github.com/cishengfu/agy-pulse) |
+| 4 | **哈基哨兵**<br>`agy-ctx-guard` | `v1.1.0` | **防对话聊爆变笨** | 独立左侧栏四档水位哨戒、只读 SQLite 多会话收件箱、客观交付回执与插件常驻开销全景审计（含 Skills / Eager 宿主税） | [`cishengfu/agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) |
+| 5 | **随身哈基米**<br>`agy-pocket` | `v0.3.5` | **U 盘随身带 & 借机清痕** | AES-256-GCM 加密打包全家族插件/记忆/配置（默认纳管 `.agy-teacher` 并强排本机备份标记）；支持借机增量归巢与一键清痕还原 | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
 | 6 | **哈基的远视主义**<br>`farsight` | `v0.1.3` | **防写死返工 & 瞎堆架构** | 动工前先看清终局再切最小一步；低成本留扩展位；复核旧上限防顶爆；排查必溯源全链路 | [`cishengfu/farsight`](https://github.com/cishengfu/farsight) |
 
 ---

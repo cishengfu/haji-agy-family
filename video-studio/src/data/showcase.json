@@ -31,7 +31,7 @@
       "id": "agy-memory",
       "cnName": "哈基秘书",
       "enName": "AGY Memory",
-      "version": "v0.8.0",
+      "version": "v0.8.1",
       "category": "防 AI 失忆",
       "logo": "logos/agy-memory.png",
       "accent": "#4a7ce0",
@@ -46,7 +46,7 @@
       "id": "agy-scratchpad",
       "cnName": "哈基随笔",
       "enName": "AGY Scratchpad",
-      "version": "v0.2.3",
+      "version": "v0.2.4",
       "category": "灵感备忘",
       "logo": "logos/agy-scratchpad.png",
       "accent": "#d98a2b",
@@ -61,7 +61,7 @@
       "id": "agy-pulse",
       "cnName": "哈基信使",
       "enName": "AGY Pulse",
-      "version": "v0.4.1",
+      "version": "v0.4.2",
       "category": "免费盯盘",
       "logo": "logos/agy-pulse.png",
       "accent": "#0ea5a4",
@@ -76,7 +76,7 @@
       "id": "agy-ctx-guard",
       "cnName": "哈基哨兵",
       "enName": "AGY Sentinel",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "防对话聊爆",
       "logo": "logos/agy-ctx-guard.png",
       "accent": "#16a34a",
@@ -84,14 +84,14 @@
       "highlights": [
         "黄金舒适区双标尺四档灯提醒，面板可直接调参防聊爆变笨",
         "只读 SQLite 聚合多会话审批、提问与停滞子代理，绝不污染宿主",
-        "生成只认真实退出码的客观交付回执，顺手审计插件 4 倍扣额风险"
+        "生成只认真实退出码的客观交付回执，顺手审计插件规则/Skills/MCP 常驻开销"
       ]
     },
     {
       "id": "agy-pocket",
       "cnName": "随身哈基米",
       "enName": "AGY Pocket",
-      "version": "v0.3.4",
+      "version": "v0.3.5",
       "category": "U 盘随身带",
       "logo": "logos/agy-pocket.png",
       "accent": "#c07840",
