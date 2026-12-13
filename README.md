@@ -25,12 +25,12 @@
 
 | 序号 | 插件 | 版本 | 专治什么痛点？ | 核心亮点 | 开源仓库 |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| 1 | **哈基秘书**<br>`agy-memory` | `v0.9.0` | **防 AI 失忆** | 开新窗口自动带出偏好、进度和踩坑（8 位短 ID 限流降噪）；跨项目 `[[双链]]` 星图体检；多机双向 L3 原话双册云同步、幂等凭据脱敏、借机零外流隔离与分级懒加载 | [`cishengfu/agy-memory`](https://github.com/cishengfu/agy-memory) |
-| 2 | **哈基随笔**<br>`agy-scratchpad` | `v0.2.4` | **灵感备忘不打断** | 平时 0 Hook + MCP 全面懒加载零常驻开销；每条独立预览/编辑态与影子「小抄」隐身；可顺手同步哈基秘书 | [`cishengfu/agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) |
-| 3 | **哈基信使**<br>`agy-pulse` | `v0.4.2` | **零 Token 免费盯盘** | 后台自己巡检 GitHub / RSS / B 站收藏夹 / 本地仓库；MCP 分级懒加载降常驻；支持一键送学去重分流与仅限本轮轻声报信 | [`cishengfu/agy-pulse`](https://github.com/cishengfu/agy-pulse) |
-| 4 | **哈基哨兵**<br>`agy-ctx-guard` | `v1.1.0` | **防对话聊爆变笨** | 独立左侧栏四档水位哨戒、只读 SQLite 多会话收件箱、客观交付回执与插件常驻开销全景审计（含 Skills / Eager 宿主税） | [`cishengfu/agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) |
-| 5 | **随身哈基米**<br>`agy-pocket` | `v0.4.0` | **U 盘随身带 & 借机清痕** | AES-256-GCM 离线自给随身转生（永久换机解绑 U 盘 Node、`node/rclone/git` 三态体检、客户端偏好白名单）；近期 L3 原话随行、借机 `--config NUL` 零落盘云拉取、增量归巢与一键清痕还原 | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
-| 6 | **哈基的远视主义**<br>`farsight` | `v0.1.3` | **防写死返工 & 瞎堆架构** | 动工前先看清终局再切最小一步；低成本留扩展位；复核旧上限防顶爆；排查必溯源全链路 | [`cishengfu/farsight`](https://github.com/cishengfu/farsight) |
+| 1 | **哈基秘书**<br>`agy-memory` | `v0.9.1` | **防 AI 失忆** | 开新窗口自动带出偏好、进度和踩坑；零依赖轻桥面板瘦身至 94 KB；L3 `works/` 超 7 天透明无损压缩、一次性审计子会话过滤、多机双向原话云同步与借机零外流隔离 | [`cishengfu/agy-memory`](https://github.com/cishengfu/agy-memory) |
+| 2 | **哈基随笔**<br>`agy-scratchpad` | `v0.2.5` | **灵感备忘不打断** | 平时 0 Hook + MCP 全面懒加载零常驻开销；零依赖轻桥面板瘦身至 61 KB；无锁指纹短路轮询、归档分页、关联记忆失效轻提示与影子「小抄」隐身 | [`cishengfu/agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) |
+| 3 | **哈基信使**<br>`agy-pulse` | `v0.4.3` | **零 Token 免费盯盘** | 后台自己巡检 GitHub / RSS / B 站收藏夹 / 本地仓库；零依赖轻桥面板瘦身至 105 KB；未读缓存加速、按月冷归档、直聊最新模型预设与仅限本轮轻声报信 | [`cishengfu/agy-pulse`](https://github.com/cishengfu/agy-pulse) |
+| 4 | **哈基哨兵**<br>`agy-ctx-guard` | `v1.1.1` | **防对话聊爆变笨** | 独立左侧栏四档水位哨戒与只读 SQLite 多会话收件箱；零依赖轻桥面板瘦身至 65 KB；绿灯热路径零同步刷盘、多会话隔离与全家族审计（纳入全局 MCP 与面板体积提醒） | [`cishengfu/agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) |
+| 5 | **随身哈基米**<br>`agy-pocket` | `v0.4.1` | **U 盘随身带 & 借机清痕** | AES-256-GCM 离线自给随身转生（永久换机解绑 U 盘 Node、`node/rclone/git` 三态体检、客户端偏好白名单）；零依赖轻桥面板瘦身至 78 KB；强排 `.guest-mode.json` 与高频噪音过滤 | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
+| 6 | **哈基的远视主义**<br>`farsight` | `v0.1.4` | **防写死返工 & 瞎堆架构** | 常驻规则精炼至 492 字符（降噪 41%）；动工前先对齐终局再切最小一步；低成本留扩展位；增量复核旧上限；排障与改动约束必溯源全链路 | [`cishengfu/farsight`](https://github.com/cishengfu/farsight) |
 
 ---
 
