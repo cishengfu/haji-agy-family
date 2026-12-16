@@ -1,7 +1,7 @@
 {
   "brand": {
-    "title": "哈基家族 · Antigravity 开源六件套",
-    "subtitle": "专治 AI 失忆、上下文聊爆、换机重配麻烦与追更漏看",
+    "title": "哈基家族 · Antigravity 开源七件套",
+    "subtitle": "专治 AI 失忆、上下文聊爆、换机重配麻烦、追更漏看与素材自动搬运入库",
     "repoOwner": "github.com/cishengfu",
     "installLine": "git clone https://github.com/cishengfu/agy-memory && install.bat",
     "badges": ["解决真实开发痛点", "不用额外装环境", "开源免费零依赖"]
@@ -61,14 +61,14 @@
       "id": "agy-pulse",
       "cnName": "哈基信使",
       "enName": "AGY Pulse",
-      "version": "v0.4.3",
+      "version": "v0.4.4",
       "category": "免费盯盘",
       "logo": "logos/agy-pulse.png",
       "accent": "#0ea5a4",
-      "tagline": "零 Token 自动帮你盯 GitHub 发版、B 站收藏夹、RSS 和本地仓库，有动静轻声报信",
+      "tagline": "零 Token 自动帮你盯 GitHub 发版、B 站收藏夹/合集/视频列表、RSS 和本地仓库，有动静轻声报信",
       "highlights": [
-        "后台零 Token 巡检 GitHub、RSS、免 Cookie B 站收藏夹与复查提醒",
-        "零依赖轻桥面板仅 105 KB，支持未读缓存加速与按月冷归档不臃肿",
+        "后台零 Token 巡检 GitHub、RSS、免 Cookie B 站收藏夹/合集/视频列表与复查提醒",
+        "零依赖轻桥面板 109 KB，支持白名单 autoPorter 自动派单与气泡一键交给搬运工",
         "仅限当前本轮轻声报信绝不跨轮刷屏，可一键送去学习或转存随笔/记忆"
       ]
     },
@@ -91,14 +91,14 @@
       "id": "agy-pocket",
       "cnName": "随身哈基米",
       "enName": "AGY Pocket",
-      "version": "v0.4.1",
+      "version": "v0.4.2",
       "category": "U 盘随身带",
       "logo": "logos/agy-pocket.png",
       "accent": "#c07840",
       "tagline": "把插件、记忆和个人配置加密装进 U 盘随身带，借别人电脑用完一键清痕",
       "highlights": [
         "插上 U 盘自动对比加密同步，零依赖轻桥面板仅 78 KB 且永久换机脱盘运行",
-        "支持近期 L3 原话随行与借机零落盘云拉取，强排借机状态与外设高频噪音",
+        "默认纳管 .agy-porter 账本并强排暂存区与凭据，支持近期 L3 原话随行与借机云拉取",
         "出门前支持 node/rclone/git 三态体检与一键验包，用完一键清痕还原"
       ]
     },
@@ -115,6 +115,21 @@
         "常驻规则精炼至 492 字符（降噪 41%），先对齐终局目标再切稳妥最小一步",
         "低成本顺手留扩展位，坚决不为了假想需求提前堆重抽象或空壳",
         "增改功能必复核旧上限，排查异常与改约束必溯源全链路至因果闭合"
+      ]
+    },
+    {
+      "id": "agy-porter",
+      "cnName": "哈基搬运工",
+      "enName": "AGY Porter",
+      "version": "v0.1.0",
+      "category": "自动搬运入库",
+      "logo": "logos/agy-porter.png",
+      "accent": "#263f5c",
+      "tagline": "与哈基信使双层解耦的本地素材自动搬运、多盘存量认领防重下与个人图书馆入库中枢",
+      "highlights": [
+        "侧边栏控制台 + 可脱壳独立无头 Worker，关掉 IDE 也能限速长跑且支持跨盘原子落盘",
+        "多盘严格只读存量认领防重下（零改动老文件），B 站主力 BBDown 最高画质无 4K60 上限",
+        "与哈基信使零侵入双向联动，零依赖轻桥面板仅 45 KB，预留多站点适配器槽位"
       ]
     }
   ]

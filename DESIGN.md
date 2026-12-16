@@ -1,6 +1,6 @@
 # 哈基家族 · Antigravity 插件统一设计契约（DESIGN.md）
 
-> 遵循 Google Labs `DESIGN.md` 规范沉淀，作为哈基家族实体侧边栏面板（`agy-memory`、`agy-scratchpad`、`agy-pulse`、`agy-ctx-guard`、`agy-pocket`、`agy-engineer`、`agy-teacher`）及后续 Stitch / Coding Agent / 宣传视频工程的唯一视觉契约。
+> 遵循 Google Labs `DESIGN.md` 规范沉淀，作为哈基家族实体侧边栏面板（`agy-memory`、`agy-scratchpad`、`agy-pulse`、`agy-ctx-guard`、`agy-pocket`、`agy-engineer`、`agy-teacher`、`agy-porter`）及后续 Stitch / Coding Agent / 宣传视频工程的唯一视觉契约。
 
 ---
 
@@ -54,6 +54,7 @@
 | `farsight` | 哈基的远视主义 | 远景钢靛蓝 | `#6366f1` | 仰望星空的小望远镜白猫 |
 | `agy-engineer` | 哈基工程师 | 赤陶工坊红 | `#c84b31` | 戴工程安全帽与卷起蓝图的白猫（暗色 `#e06c50`） |
 | `agy-teacher` | 哈基老师 | 书院墨青 | `#2f7d6d` | 戴墨青学士帽（暖黄流苏）抱精装书白猫（暗色 `#4db8a1`） |
+| `agy-porter` | 哈基搬运工 | 深海藏青 | `#263f5c` | 歪戴深海藏青物流工装鸭舌帽抱贴标签米卡其瓦楞快递盒的正编值班白猫（暗色 `#5c85b5`） |
 
 ---
 
@@ -74,7 +75,7 @@
 
 ### 4.1 命名展示分层原则（承自 `[[哈基家族插件UI规范]]`）
 
-- **外层左侧栏「插件」入口**：仅显示极简中文短名（`随身哈基米 / 哈基秘书 / 哈基信使 / 哈基随笔 / 哈基哨兵 / 哈基工程师 / 哈基老师`）。
+- **外层左侧栏「插件」入口**：仅显示极简中文短名（`随身哈基米 / 哈基秘书 / 哈基信使 / 哈基随笔 / 哈基哨兵 / 哈基工程师 / 哈基老师 / 哈基搬运工`）。
 - **内层面板顶栏三层结构**：
   1. **一级**：`哈基XX · AGY Xxx`（可选紧凑状态徽章）
   2. **二级**：一句话固定功能定位副标题
