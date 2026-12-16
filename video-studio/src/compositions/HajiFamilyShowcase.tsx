@@ -15,7 +15,7 @@ const { brand, tokens, plugins } = showcaseData;
 
 type PluginItem = (typeof plugins)[number];
 
-/** 场景 1：六猫列阵亮相与品牌定调（0 - 105 帧，3.5 秒） */
+/** 场景 1：七猫列阵亮相与品牌定调（0 - 105 帧，3.5 秒） */
 const IntroScene: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -37,18 +37,18 @@ const IntroScene: React.FC = () => {
         opacity: outOpacity,
       }}
     >
-      {/* 六只毛绒白猫图标弹性依次入场 */}
+      {/* 七只毛绒白猫图标弹性依次入场 */}
       <div
         style={{
           display: 'flex',
           alignItems: 'stretch',
           justifyContent: 'center',
-          gap: 22,
+          gap: 16,
         }}
       >
         {plugins.map((plugin, idx) => {
           const pop = spring({
-            frame: frame - idx * 5,
+            frame: frame - idx * 4,
             fps,
             config: { damping: 14, stiffness: 150, mass: 0.8 },
           });
@@ -56,15 +56,15 @@ const IntroScene: React.FC = () => {
             <div
               key={plugin.id}
               style={{
-                width: 210,
-                padding: '20px 14px 18px',
+                width: 204,
+                padding: '18px 12px 16px',
                 borderRadius: 12,
                 backgroundColor: tokens.bg2,
                 border: `1px solid ${tokens.bd1}`,
                 display: 'flex',
                 flexDirection: 'column',
                 alignItems: 'center',
-                gap: 12,
+                gap: 11,
                 transform: `translateY(${(1 - pop) * 28}px) scale(${0.86 + pop * 0.14})`,
                 opacity: pop,
               }}
@@ -144,7 +144,7 @@ const IntroScene: React.FC = () => {
             lineHeight: 1.2,
           }}
         >
-          Google Antigravity · 哈基开源六件套
+          Google Antigravity · 哈基开源七件套
         </div>
         <div style={{ fontSize: 22, color: tokens.fg2 }}>{brand.subtitle}</div>
         <div style={{ display: 'flex', gap: 14, marginTop: 6 }}>
@@ -270,6 +270,8 @@ const SpotlightScene: React.FC = () => {
       style={{
         width: '100%',
         height: '100%',
+        padding: '0 64px',
+        boxSizing: 'border-box',
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'center',
@@ -408,64 +410,104 @@ const SpotlightScene: React.FC = () => {
       )}
 
       {stage === 1 && (
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 28 }}>
-          {[plugins[4], plugins[2]].map((item, idx) => (
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 22 }}>
+          {[
+            {
+              item: plugins[2],
+              badge: '零 Token 盯盘',
+              footer: '发现新更轻声报信，支持一键派单给搬运工',
+            },
+            {
+              item: plugins[6],
+              badge: '最高画质入库',
+              footer: '多盘只读认领防重下，独立 Worker 关机不断档',
+            },
+            {
+              item: plugins[4],
+              badge: 'U 盘加密清痕',
+              footer: '默认纳管全家族含搬运工账本，借机用完零留痕',
+            },
+          ].map(({ item, badge, footer }) => (
             <div
               key={item.id}
               style={{
                 backgroundColor: tokens.bg2,
                 border: `1px solid ${tokens.bd1}`,
                 borderRadius: 14,
-                padding: 28,
+                padding: 24,
                 display: 'flex',
                 flexDirection: 'column',
-                gap: 20,
+                gap: 16,
               }}
             >
-              {renderPanelHeader(item, idx === 0 ? '换电脑 / 借机干活不折腾' : '后台盯更新不花一分额度')}
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
+                <Img
+                  src={staticFile(item.logo)}
+                  style={{
+                    width: 56,
+                    height: 56,
+                    borderRadius: 10,
+                    backgroundColor: tokens.bg3,
+                    padding: 4,
+                    border: `1px solid ${tokens.bd1}`,
+                  }}
+                />
+                <div style={{ flex: 1, minWidth: 0 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+                    <span style={{ fontSize: 21, fontWeight: 700, color: tokens.fg1 }}>{item.cnName}</span>
+                    <span
+                      style={{
+                        fontFamily: tokens.fontMono,
+                        fontSize: 12.5,
+                        color: item.accent,
+                        backgroundColor: tokens.bg3,
+                        border: `1px solid ${tokens.bd1}`,
+                        padding: '2px 9px',
+                        borderRadius: 999,
+                      }}
+                    >
+                      {badge}
+                    </span>
+                  </div>
+                  <div style={{ fontFamily: tokens.fontMono, fontSize: 13, color: tokens.fg3, marginTop: 2 }}>
+                    {item.enName} · {item.version}
+                  </div>
+                </div>
+              </div>
+
+              <div style={{ fontSize: 15.5, color: tokens.fg2, lineHeight: 1.45 }}>{item.tagline}</div>
+
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
                 {item.highlights.map((h) => (
                   <div
                     key={h}
                     style={{
                       backgroundColor: tokens.bg1,
                       border: `1px solid ${tokens.bd2}`,
-                      borderRadius: 10,
-                      padding: '16px 18px',
-                      fontSize: 17,
+                      borderRadius: 8,
+                      padding: '11px 13px',
+                      fontSize: 14.5,
                       color: tokens.fg1,
-                      lineHeight: 1.45,
+                      lineHeight: 1.42,
                     }}
                   >
                     • {h}
                   </div>
                 ))}
               </div>
+
               <div
                 style={{
                   marginTop: 'auto',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'space-between',
-                  padding: '12px 16px',
-                  borderRadius: 10,
+                  padding: '10px 14px',
+                  borderRadius: 8,
                   backgroundColor: tokens.bg3,
                   border: `1px solid ${tokens.bd1}`,
+                  fontSize: 13.5,
+                  color: tokens.fg2,
                 }}
               >
-                <span style={{ fontSize: 15, color: tokens.fg2 }}>
-                  {idx === 0 ? '插上 U 盘自动同步，借机用完一键还原不留痕' : '有新动态轻声报信，不刷屏不打断写代码'}
-                </span>
-                <span
-                  style={{
-                    fontFamily: tokens.fontMono,
-                    fontSize: 14,
-                    color: item.accent,
-                    fontWeight: 700,
-                  }}
-                >
-                  {idx === 0 ? '加密清痕' : '零 Token'}
-                </span>
+                {footer}
               </div>
             </div>
           ))}
@@ -562,12 +604,12 @@ const SpotlightScene: React.FC = () => {
   );
 };
 
-/** 场景 3：六件套 3x2 全景矩阵总览（315 - 450 帧，4.5 秒） */
+/** 场景 3：七件套 4+3 全景矩阵总览（315 - 450 帧，4.5 秒） */
 const MatrixScene: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const activeIndex = Math.floor(interpolate(frame, [15, 120], [0, 5.99], {
+  const activeIndex = Math.floor(interpolate(frame, [15, 120], [0, plugins.length - 0.01], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   }));
@@ -577,102 +619,131 @@ const MatrixScene: React.FC = () => {
     extrapolateRight: 'clamp',
   });
 
+  const rows = [plugins.slice(0, 4), plugins.slice(4)];
+
+  const renderCard = (plugin: PluginItem, idx: number) => {
+    const pop = spring({
+      frame: frame - idx * 4,
+      fps,
+      config: { damping: 16, stiffness: 150 },
+    });
+    const isFocus = idx === activeIndex;
+    return (
+      <div
+        key={plugin.id}
+        style={{
+          width: 416,
+          backgroundColor: isFocus ? tokens.bg3 : tokens.bg2,
+          border: `1px solid ${isFocus ? plugin.accent : tokens.bd1}`,
+          borderRadius: 12,
+          padding: 18,
+          display: 'flex',
+          flexDirection: 'column',
+          gap: 12,
+          transform: `translateY(${(1 - pop) * 18}px)`,
+          opacity: pop,
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+          <Img
+            src={staticFile(plugin.logo)}
+            style={{
+              width: 54,
+              height: 54,
+              borderRadius: 10,
+              backgroundColor: tokens.bg1,
+              padding: 4,
+              border: `1px solid ${tokens.bd2}`,
+            }}
+          />
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+              <span style={{ fontSize: 19, fontWeight: 700, color: tokens.fg1, whiteSpace: 'nowrap' }}>
+                {plugin.cnName}
+              </span>
+              <span
+                style={{
+                  fontFamily: tokens.fontMono,
+                  fontSize: 12.5,
+                  color: plugin.accent,
+                  backgroundColor: tokens.bg1,
+                  padding: '2px 8px',
+                  borderRadius: 999,
+                }}
+              >
+                {plugin.version}
+              </span>
+            </div>
+            <div style={{ fontSize: 12.5, color: tokens.fg3, marginTop: 2 }}>
+              {plugin.enName} · {plugin.category}
+            </div>
+          </div>
+        </div>
+        <div style={{ fontSize: 14.5, color: tokens.fg2, lineHeight: 1.42 }}>
+          {plugin.tagline}
+        </div>
+        <div
+          style={{
+            marginTop: 'auto',
+            paddingTop: 9,
+            borderTop: `1px solid ${tokens.bd2}`,
+            fontSize: 13.5,
+            color: tokens.fg1,
+            lineHeight: 1.38,
+          }}
+        >
+          ✓ {plugin.highlights[0]}
+        </div>
+      </div>
+    );
+  };
+
   return (
     <div
       style={{
         width: '100%',
         height: '100%',
+        padding: '0 64px',
+        boxSizing: 'border-box',
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'center',
-        gap: 24,
+        gap: 20,
         opacity: fadeOut,
       }}
     >
-      <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between' }}>
+      <div
+        style={{
+          width: 1718,
+          maxWidth: '100%',
+          margin: '0 auto',
+          display: 'flex',
+          alignItems: 'baseline',
+          justifyContent: 'space-between',
+        }}
+      >
         <div style={{ fontSize: 30, fontWeight: 800, color: tokens.fg1 }}>
-          六件套分工一览 · 各管一摊、干活更省心
+          七件套分工一览 · 各管一摊、干活更省心
         </div>
         <div style={{ fontSize: 16, color: tokens.fg3 }}>
           按需挑选，尽量少占平时对话额度
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 22 }}>
-        {plugins.map((plugin, idx) => {
-          const pop = spring({
-            frame: frame - idx * 4,
-            fps,
-            config: { damping: 16, stiffness: 150 },
-          });
-          const isFocus = idx === activeIndex;
-          return (
-            <div
-              key={plugin.id}
-              style={{
-                backgroundColor: isFocus ? tokens.bg3 : tokens.bg2,
-                border: `1px solid ${isFocus ? plugin.accent : tokens.bd1}`,
-                borderRadius: 12,
-                padding: 22,
-                display: 'flex',
-                flexDirection: 'column',
-                gap: 14,
-                transform: `translateY(${(1 - pop) * 18}px)`,
-                opacity: pop,
-              }}
-            >
-              <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-                <Img
-                  src={staticFile(plugin.logo)}
-                  style={{
-                    width: 60,
-                    height: 60,
-                    borderRadius: 10,
-                    backgroundColor: tokens.bg1,
-                    padding: 4,
-                    border: `1px solid ${tokens.bd2}`,
-                  }}
-                />
-                <div style={{ flex: 1, minWidth: 0 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
-                    <span style={{ fontSize: 20, fontWeight: 700, color: tokens.fg1 }}>
-                      {plugin.cnName}
-                    </span>
-                    <span
-                      style={{
-                        fontFamily: tokens.fontMono,
-                        fontSize: 13,
-                        color: plugin.accent,
-                        backgroundColor: tokens.bg1,
-                        padding: '2px 8px',
-                        borderRadius: 999,
-                      }}
-                    >
-                      {plugin.version}
-                    </span>
-                  </div>
-                  <div style={{ fontSize: 13, color: tokens.fg3, marginTop: 2 }}>
-                    {plugin.enName} · {plugin.category}
-                  </div>
-                </div>
-              </div>
-              <div style={{ fontSize: 15.5, color: tokens.fg2, lineHeight: 1.45 }}>
-                {plugin.tagline}
-              </div>
-              <div
-                style={{
-                  marginTop: 'auto',
-                  paddingTop: 10,
-                  borderTop: `1px solid ${tokens.bd2}`,
-                  fontSize: 14,
-                  color: tokens.fg1,
-                }}
-              >
-                ✓ {plugin.highlights[0]}
-              </div>
-            </div>
-          );
-        })}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
+        {rows.map((row, rowIdx) => (
+          <div
+            key={rowIdx}
+            style={{
+              display: 'flex',
+              justifyContent: 'center',
+              alignItems: 'stretch',
+              gap: 18,
+            }}
+          >
+            {row.map((plugin, colIdx) => renderCard(plugin, rowIdx * 4 + colIdx))}
+          </div>
+        ))}
       </div>
     </div>
   );
@@ -744,7 +815,7 @@ const OutroScene: React.FC = () => {
       <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 18, color: tokens.fg3 }}>
         <span>{brand.repoOwner}</span>
         <span>·</span>
-        <span>已提交至 AGY Market 插件市场</span>
+        <span>已上架 AGY Market 插件市场</span>
       </div>
     </div>
   );
@@ -759,7 +830,7 @@ export const HajiFamilyShowcase: React.FC = () => {
     sectionLabel = '04 / 一键安装';
     stepText = 'SCENE 04/04';
   } else if (frame >= 315) {
-    sectionLabel = '03 / 六件套分工';
+    sectionLabel = '03 / 七件套分工';
     stepText = 'SCENE 03/04';
   } else if (frame >= 105) {
     sectionLabel = '02 / 解决什么问题';

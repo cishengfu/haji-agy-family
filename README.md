@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/license-MIT-4f5869?style=flat-square" alt="license" />
   </p>
   <a href="./showcase/haji-family-showcase.mp4">
-    <img src="./showcase/haji-family-showcase.gif" alt="哈基家族 Antigravity 开源六件套全家福宣传动图" width="840" />
+    <img src="./showcase/haji-family-showcase.gif" alt="哈基家族 Antigravity 开源七件套全家福宣传动图" width="840" />
   </a>
   <p>
     🎬 <a href="./showcase/haji-family-showcase.mp4">下载 / 查看 1080p 高清宣传片（MP4 · 18s）</a> ·
@@ -41,7 +41,7 @@
 
 - **Windows 用户**：克隆任意仓库后，直接双击或运行仓库根目录下的 `install.bat`；
 - **AI 助手一键代装**：直接把仓库里的 `INSTALL_AGENT.md` 丢给 Antigravity，让 AI 按步骤替你装好；
-- **AGY Market 插件市场**：已全部通过 `azwosile/agy-market-catalog` 官方校验（`check-submission.mjs` 6/6 `APPROVED`）并正式合入上架（[#24](https://github.com/azwosile/agy-market-catalog/pull/24) · [#25](https://github.com/azwosile/agy-market-catalog/pull/25) `MERGED`），后续随 GitHub Release 每 30 分钟自动同步新版。
+- **AGY Market 插件市场**：前六件套已全部通过 `azwosile/agy-market-catalog` 官方校验并正式合入上架（[#24](https://github.com/azwosile/agy-market-catalog/pull/24) · [#25](https://github.com/azwosile/agy-market-catalog/pull/25) `MERGED`），七号位 `agy-porter` 与联动刷新已提交 PR [#72](https://github.com/azwosile/agy-market-catalog/pull/72)，后续随 GitHub Release 自动同步新版。
 
 ---
 

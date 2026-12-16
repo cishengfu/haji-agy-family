@@ -27,7 +27,7 @@ for (const section of [
 
 const showcasePath = path.join(ROOT_DIR, 'src', 'data', 'showcase.json');
 const showcase = JSON.parse(fs.readFileSync(showcasePath, 'utf8'));
-assert(Array.isArray(showcase.plugins) && showcase.plugins.length === 6, 'showcase.json 必须包含 6 个插件');
+assert(Array.isArray(showcase.plugins) && showcase.plugins.length >= 7, 'showcase.json 必须至少包含 7 个插件');
 
 const requiredFields = ['id', 'cnName', 'enName', 'version', 'logo', 'accent', 'tagline', 'highlights'];
 for (const plugin of showcase.plugins) {
@@ -39,4 +39,4 @@ for (const plugin of showcase.plugins) {
   assert(fs.existsSync(logoAbs) && fs.statSync(logoAbs).size > 0, `缺少有效图标: ${logoAbs}`);
 }
 
-console.log(`校验通过: DESIGN.md 章节完整，showcase.json ${showcase.plugins.length} 个插件及 6 张图标均就绪。`);
+console.log(`校验通过: DESIGN.md 章节完整，showcase.json ${showcase.plugins.length} 个插件及 ${showcase.plugins.length} 张图标均就绪。`);

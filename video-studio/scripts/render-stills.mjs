@@ -8,7 +8,7 @@ const STILLS_DIR = path.join(ROOT_DIR, 'out', 'stills');
 fs.mkdirSync(STILLS_DIR, { recursive: true });
 
 const npxCmd = process.platform === 'win32' ? 'cmd.exe' : 'npx';
-const frames = [55, 145, 380, 500];
+const frames = [55, 145, 215, 380, 500];
 
 for (const frame of frames) {
   const outFile = path.join(STILLS_DIR, `frame-${frame}.png`);

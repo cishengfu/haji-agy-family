@@ -124,7 +124,7 @@
       "version": "v0.1.0",
       "category": "自动搬运入库",
       "logo": "logos/agy-porter.png",
-      "accent": "#263f5c",
+      "accent": "#6fa3d6",
       "tagline": "与哈基信使双层解耦的本地素材自动搬运、多盘存量认领防重下与个人图书馆入库中枢",
       "highlights": [
         "侧边栏控制台 + 可脱壳独立无头 Worker，关掉 IDE 也能限速长跑且支持跨盘原子落盘",
