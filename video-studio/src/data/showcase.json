@@ -61,14 +61,14 @@
       "id": "agy-pulse",
       "cnName": "哈基信使",
       "enName": "AGY Pulse",
-      "version": "v0.4.5",
+      "version": "v0.4.6",
       "category": "免费盯盘",
       "logo": "logos/agy-pulse.png",
       "accent": "#0ea5a4",
       "tagline": "零 Token 自动帮你盯 GitHub 发版、B 站收藏夹/合集/视频列表、RSS 和本地仓库，有动静轻声报信",
       "highlights": [
-        "后台零 Token 巡检 GitHub、RSS、免 Cookie B 站收藏夹/合集/视频列表与复查提醒",
-        "零依赖轻桥面板 109 KB，支持白名单 autoPorter 自动派单与气泡一键交给搬运工",
+        "后台零 Token 巡检 GitHub、RSS、免 Cookie B 站收藏夹/大合集倒序回查/视频列表与复查提醒",
+        "零依赖轻桥面板 116 KB，支持白名单 autoPorter 自动派单、好物捡漏隔离与一键防偷窥",
         "仅限当前本轮轻声报信绝不跨轮刷屏，可一键送去学习或转存随笔/记忆"
       ]
     },
@@ -121,15 +121,15 @@
       "id": "agy-porter",
       "cnName": "哈基搬运工",
       "enName": "AGY Porter",
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "category": "自动搬运入库",
       "logo": "logos/agy-porter.png",
       "accent": "#6fa3d6",
       "tagline": "与哈基信使双层解耦的本地素材自动搬运、多盘存量认领防重下与个人图书馆入库中枢",
       "highlights": [
-        "侧边栏控制台 + 可脱壳独立无头 Worker，关掉 IDE 也能限速长跑且支持跨盘原子落盘",
-        "多盘严格只读存量认领防重下（零改动老文件），B 站主力 BBDown 最高画质无 4K60 上限",
-        "与哈基信使零侵入双向联动，零依赖轻桥面板仅 45 KB，预留多站点适配器槽位"
+        "侧边栏控制台（46 KB）+ 可脱壳无头 Worker + 三阶段静默防下架定时流水线",
+        "多盘只读存量认领防重下与双门禁磁盘余量自动溢流保护（全盘不足保暂存安全停机）",
+        "B 站主力 BBDown 最高画质无硬上限（抗 CDN 403 / 弹幕去重）并与哈基信使全链路隔离联动"
       ]
     }
   ]
