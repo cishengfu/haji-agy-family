@@ -31,7 +31,7 @@
 | 4 | **哈基哨兵**<br>`agy-ctx-guard` | `v1.1.1` | **防对话聊爆变笨** | 独立左侧栏四档水位哨戒与只读 SQLite 多会话收件箱；零依赖轻桥面板瘦身至 65 KB；绿灯热路径零同步刷盘、多会话隔离与全家族审计（纳入全局 MCP 与面板体积提醒） | [`cishengfu/agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) |
 | 5 | **随身哈基米**<br>`agy-pocket` | `v0.5.1` | **U 盘随身带 & 借机清痕** | AES-256-GCM 离线自给随身转生（永久换机解绑 U 盘 Node、`node/rclone/git` 三态体检、默认纳管 `.agy-porter` 账本并强排暂存区/运行态 `locks/logs/auto-archive/pipeline.json` 与凭据）；借机出发按合并单位加密基线三方判别归巢合并（支持多包连续演进）；全链路强排 `session-privacy.json` 与 `.guest-mode.json`；客户端补丁套件文案去旧化；零依赖轻桥面板 78 KB | [`cishengfu/agy-pocket`](https://github.com/cishengfu/agy-pocket) |
 | 6 | **哈基的远视主义**<br>`farsight` | `v0.1.4` | **防写死返工 & 瞎堆架构** | 常驻规则精炼至 492 字符（降噪 41%）；动工前先对齐终局再切最小一步；低成本留扩展位；增量复核旧上限；排障与改动约束必溯源全链路 | [`cishengfu/farsight`](https://github.com/cishengfu/farsight) |
-| 7 | **哈基搬运工**<br>`agy-porter` | `v0.2.0` | **自动搬运 & 存量防重下** | 与哈基信使双层解耦的本地素材搬运与入库执行中枢；支持可脱壳独立无头 Worker、多盘只读存量认领防重下（自动覆盖主盘与备用盘，零改动老文件）、B 站最高画质无硬上限（BBDown 抗 CDN 403 / 弹幕 `.ass` 去重 / GBK 解码）、双门禁磁盘余量自动溢流保护（`minFreeSpaceGb` / `fallbackWriteRoots`）、`pulseDataDir` 全链路隔离与通用三阶段静默防下架定时流水线 `scripts/pipeline.mjs`；面板仅 46 KB | [`cishengfu/agy-porter`](https://github.com/cishengfu/agy-porter) |
+| 7 | **哈基搬运工**<br>`agy-porter` | `v0.2.1` | **自动搬运 & 存量防重下** | 与哈基信使双层解耦的本地素材搬运与入库执行中枢；支持可脱壳独立无头 Worker、多盘只读存量认领防重下（自动覆盖主盘与备用盘，零改动老文件）、跨盘自动续号识别（保留操作系统允许的原有标题符号，无编号目录零前缀）、B 站最高画质无硬上限（BBDown 抗 CDN 403 / 弹幕 `.ass` 去重 / GBK 解码）、双门禁磁盘余量自动溢流保护（`minFreeSpaceGb` / `fallbackWriteRoots`）、`pulseDataDir` 全链路隔离与通用三阶段静默防下架定时流水线 `scripts/pipeline.mjs`；面板仅 46 KB | [`cishengfu/agy-porter`](https://github.com/cishengfu/agy-porter) |
 
 ---
 
